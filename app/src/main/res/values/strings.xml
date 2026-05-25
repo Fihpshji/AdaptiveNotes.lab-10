@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Adaptive Notes Korotkyi</string>
+    <string name="back">Back</string>
+    <string name="notes_list">Notes</string>
+    <string name="details">Details</string>
+    <string name="note_description">Note: %1$s</string>
+</resources>
